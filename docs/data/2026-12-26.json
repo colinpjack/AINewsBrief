@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-26T15:58:00.848Z",
+  "date": "2026-12-26",
+  "timezone": "America/New_York",
+  "storyCount": 8,
+  "sources": [
+    "The Verge",
+    "TechCrunch",
+    "Engadget",
+    "CNET",
+    "Ars Technica",
+    "Wired",
+    "The Register",
+    "PCMag"
+  ],
+  "summarizer": "extractive",
+  "stories": [
+    {
+      "id": "0932fea61136",
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "source": "The Register",
+      "sourceHome": "https://www.theregister.com/",
+      "publishedAt": "2026-12-26T08:32:00.000Z",
+      "headline": "If you must vibe code, here are some projects we'd like to see",
+      "summary": "The brave new era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'd plant some seeds. The Reg FOSS desk is not a fan of generative AI, but our position feels increasingly lonely.",
+      "expanded": "The brave new era of turbocharged LLM-assisted software development is here, and new projects are springing up like weeds... so we thought we'd plant some seeds. The Reg FOSS desk is not a fan of generative AI, but our position feels increasingly lonely.\n\nWe keep hearing of the miracles possible with LLM-augmented development, and we have covered a few projects that did give us positive impressions, such as the port of DR GEM to Linux , the revived NextBSD , and the artful recreation of the Classic MacOS Platinum-look Finder . They are exceptions to the general rule, though. Much LLM-generated software is so uninspired and unoriginal that we're getting tired.\n\nAll-new Linux desktops, usually Wayland-based environments, often tiling or Mac-like. Ground-up homegrown operating systems – especially POSIX-style ones. (For a start, there were hundreds of the latter already...",
+      "category": "ai-financials",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "fe6dc260c975",
+      "title": "Enjoy ChatGPT, Claude, and Gemini in One App for Only $65",
+      "url": "https://www.pcmag.com/deals/enjoy-chatgpt-claude-and-gemini-in-one-app-for-only-65",
+      "source": "PCMag",
+      "sourceHome": "https://www.pcmag.com/",
+      "publishedAt": "2026-12-26T15:00:00.000Z",
+      "headline": "Enjoy ChatGPT, Claude, and Gemini in One App for Only $65",
+      "summary": "AI puts models from OpenAI, Anthropic, Google, Meta, Mistral, and Cohere behind one login. This 87% off deal is back through Jan. 3 and cuts the Advanced Business Plan from $619 to $65!",
+      "expanded": "AI puts models from OpenAI, Anthropic, Google, Meta, Mistral, and Cohere behind one login. This 87% off deal is back through Jan. 3 and cuts the Advanced Business Plan from $619 to $65!",
+      "category": "misc",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "d3cda947f777",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired",
+      "sourceHome": "https://www.wired.com/",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "headline": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "expanded": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "category": "misc",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "eca129758313",
+      "title": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent",
+      "url": "https://www.pcmag.com/news/pope-leo-xiv-ai-challenges-are-becoming-increasingly-urgent",
+      "source": "PCMag",
+      "sourceHome": "https://www.pcmag.com/",
+      "publishedAt": "2026-12-26T15:36:41.000Z",
+      "headline": "Pope Leo XIV: AI Challenges Are Becoming Increasingly Urgent",
+      "summary": "Pope Leo XIV said in his Christmas Day sermon that 'the challenges posed by artificial intelligence and technological progress' have become 'increasingly complex and urgent.",
+      "expanded": "Pope Leo XIV said in his Christmas Day sermon that 'the challenges posed by artificial intelligence and technological progress' have become 'increasingly complex and urgent.",
+      "category": "misc",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "3e65679e7b93",
+      "title": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse",
+      "url": "https://www.pcmag.com/news/too-many-ai-slop-articles-on-x-the-problem-could-get-even-worse",
+      "source": "PCMag",
+      "sourceHome": "https://www.pcmag.com/",
+      "publishedAt": "2026-12-26T13:32:13.000Z",
+      "headline": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse",
+      "summary": "Everyone can post longform articles on X—even if they are not paying subscribers, though free users won't be able to earn money from any articles they do post.",
+      "expanded": "Everyone can post longform articles on X—even if they are not paying subscribers, though free users won't be able to earn money from any articles they do post.",
+      "category": "misc",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "ed5aaa499ef2",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired",
+      "sourceHome": "https://www.wired.com/",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "expanded": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "category": "misc",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "fb66b7d2b18a",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "sourceHome": "https://techcrunch.com/",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "headline": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "expanded": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "category": "industry-trends",
+      "summarizer": "extractive"
+    },
+    {
+      "id": "ffe6db58d84e",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "sourceHome": "https://www.theverge.com/",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "headline": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony.",
+      "expanded": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony.\n\nAt this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder. Nvidia, founded in 1993, actually.",
+      "category": "industry-trends",
+      "summarizer": "extractive"
+    }
+  ]
+}
